@@ -1,0 +1,199 @@
+html{
+    scroll-behavior: smooth;
+}
+body {
+background-color: #18181b;
+margin: 0;
+padding: 0;
+font-family: Arial, sans-serif;
+box-sizing: border-box;
+color: #FFFFFF;
+overflow-x: hidden;
+}
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+border-bottom: 2px solid #ffffff;   
+}
+header ul {
+    display: flex;       /* Keeps the internal <li> links in a row */
+    list-style: none;
+    gap: 20px;           /* Space between individual links */
+    margin: 0;
+    padding: 0;
+
+}
+header ul li a{
+color: #FFFFFF;
+cursor: pointer;
+text-decoration: none;
+border: 2px solid #ffffff;
+padding: 5px 10px;
+border-radius: 4px;
+transition: background-color 0.3s, color 0.3s;
+}
+header ul li a:hover {
+background-color: #ffffff;
+color: #0f172a;
+}
+header h1 {
+font-size: 2.9em;
+}
+.btn {
+     padding: 16px 24px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;    
+}
+.btn:hover {
+    background-color: #0988c4;
+}
+header nav {
+    display: flex;       /* Forces the <ul> and the <button> onto the same line */
+    align-items: center; /* Vertically aligns the button perfectly with the links */
+    gap: 30px;           /* Puts space between the end of the menu and the button */
+}
+main {
+    padding: 5rem 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+main h1 {
+font-size: 3.5em;
+}
+.name {
+-webkit-text-stroke: 2px #ffffff;
+color: transparent;
+}
+main img {
+width: 90%;
+height: auto;
+}
+.blur {
+    position: absolute;
+    box-shadow: 0 0 1000px 50px #1d4ed8;
+    z-index: -100;
+}   
+.service-card {
+    width: 350px;
+    height: 250px;
+    background-color: #1e293b;
+    border: 2px solid #38bdf8;
+    border-radius: 8px;
+    padding: 20px;
+}
+.service-container {
+    display: flex;
+    /* Adds space between the stacked items */
+    gap: 20px;              
+    /* Centers the boxes horizontally on the screen */
+    align-items: center;
+    padding: 40px;
+}
+.service-card button {
+    /* THE FIX: Pushes the button down, away from the text above it */
+    margin-top: 100px; 
+    
+    /* Keep your normal button padding (inside the button) clean */
+    padding: 10px 20px;
+}
+section h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+/* 1. Style the main form container box */
+form {
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: #1e293b; /* Dark slate background */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    
+    /* Stack form elements up and down */
+    display: flex;
+    flex-direction: column;
+}
+
+/* 2. Style the text labels */
+form label {
+    color: #94a3b8;            /* Soft gray/blue text */
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;        /* Space between label and its input box */
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* 3. Style the Input fields AND the Textarea together */
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    background-color: #0f172a; /* Deeper dark background for contrast */
+    color: #ffffff;            /* White text when typing */
+    border: 2px solid #334155; /* Subtle border border */
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-size: 1rem;
+    margin-bottom: 24px;       /* Spacing before the next label starts */
+    font-family: inherit;      /* Forces textarea to use your site's font */
+    outline: none;             /* Removes the browser's default ugly blue ring */
+    
+    /* Smooth transition for the glow effect below */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Fix textarea resizing behavior */
+form textarea {
+    resize: vertical;          /* Allows users to pull it down, but not distort sideways */
+}
+
+/* 4. THE FOCUS GLOW EFFECT: When a user clicks inside an input box */
+form input:focus,
+form textarea:focus {
+    border-color: #38bdf8;     /* Swaps border to bright neon blue */
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.4); /* Gives it a neon neon glow */
+}
+
+/* 5. Style the Submit Button */
+form .btn {
+    background-color: #38bdf8; /* Bright blue background */
+    color: #0f172a;            /* Dark text inside button */
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    
+    /* Smooth transition for the hover effect */
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Button Hover State */
+form .btn:hover {
+    background-color: #0ea5e9; /* Slightly darker cyan on hover */
+    transform: translateY(-2px); /* Makes the button lift up slightly */
+}
+
+form .btn:active {
+    transform: translateY(0);    /* Snaps it back down when clicked */
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e293b;
+    color: #94a3b8;
+}
+footer span {
+    color: #38bdf8;
+    font-weight: 600;  
+}
